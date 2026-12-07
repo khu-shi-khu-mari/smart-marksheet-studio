@@ -1,0 +1,6 @@
+Flask
+gunicorn
+Flask-SQLAlchemy
+Werkzeug
+reportlab
+Pillow
